@@ -1,0 +1,32 @@
+CREATE TABLE
+INSERT 0 5
+      name       | brand  
+-----------------+--------
+ Apple MacBook   | Apple
+ Dell Inspiron   | Dell
+ Dell XPS        | Dell
+ HP Pavilion     | HP
+ Lenovo ThinkPad | Lenovo
+(5 rows)
+
+     name      |                           details                           
+---------------+-------------------------------------------------------------
+ Dell Inspiron | {"ram": 16, "tags": ["laptop", "office"], "brand": "Dell"}
+ Dell XPS      | {"ram": 32, "tags": ["laptop", "premium"], "brand": "Dell"}
+(2 rows)
+
+   tag   | product_count 
+---------+---------------
+ laptop  |             5
+ office  |             2
+ premium |             2
+ student |             1
+(4 rows)
+
+     name      | updated_ram 
+---------------+-------------
+ Dell Inspiron | 32
+(1 row)
+
+UPDATE 1
+CREATE INDEX
