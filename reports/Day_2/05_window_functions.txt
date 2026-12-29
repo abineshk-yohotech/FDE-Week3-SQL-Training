@@ -1,0 +1,44 @@
+ id |  name   | department | salary | department_rank 
+----+---------+------------+--------+-----------------
+  5 | Karthik | Finance    |  90000 |               1
+  8 | Anitha  | HR         |  48000 |               1
+  2 | Priya   | HR         |  45000 |               2
+  4 | Divya   | IT         |  75000 |               1
+  7 | Suresh  | IT         |  68000 |               2
+  3 | Rahul   | IT         |  60000 |               3
+  6 | Meena   | Sales      |  52000 |               1
+  1 | Arun    | Sales      |  30000 |               2
+(8 rows)
+
+ id |  name   | salary | previous_salary | next_salary 
+----+---------+--------+-----------------+-------------
+  1 | Arun    |  30000 |            NULL |       45000
+  2 | Priya   |  45000 |           30000 |       60000
+  3 | Rahul   |  60000 |           45000 |       75000
+  4 | Divya   |  75000 |           60000 |       90000
+  5 | Karthik |  90000 |           75000 |       52000
+  6 | Meena   |  52000 |           90000 |       68000
+  7 | Suresh  |  68000 |           52000 |       48000
+  8 | Anitha  |  48000 |           68000 |        NULL
+(8 rows)
+
+ id |  name   | salary | running_total 
+----+---------+--------+---------------
+  1 | Arun    |  30000 |         30000
+  2 | Priya   |  45000 |         75000
+  3 | Rahul   |  60000 |        135000
+  4 | Divya   |  75000 |        210000
+  5 | Karthik |  90000 |        300000
+  6 | Meena   |  52000 |        352000
+  7 | Suresh  |  68000 |        420000
+  8 | Anitha  |  48000 |        468000
+(8 rows)
+
+ department |  name   | salary 
+------------+---------+--------
+ Finance    | Karthik |  90000
+ HR         | Anitha  |  48000
+ IT         | Divya   |  75000
+ Sales      | Meena   |  52000
+(4 rows)
+
