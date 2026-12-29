@@ -1,0 +1,7 @@
+PostgreSQL connection successful
+Normal query matches: 20
+First three records: [(1, 1, 101), (10001, 1, 101), (20001, 1, 101)]
+Unsafe query matches: 200000
+Safe integer query: Invalid input rejected
+Safe text comparison matches: 0
+Conclusion: Always use parameterized queries.
