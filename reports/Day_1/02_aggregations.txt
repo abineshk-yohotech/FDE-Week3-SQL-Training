@@ -1,0 +1,39 @@
+ department | employee_count 
+------------+----------------
+ Finance    |              1
+ HR         |              2
+ IT         |              3
+ Sales      |              2
+(4 rows)
+
+ department | average_salary 
+------------+----------------
+ Finance    |       90000.00
+ HR         |       46500.00
+ IT         |       67666.67
+ Sales      |       41000.00
+(4 rows)
+
+ department | employee_count 
+------------+----------------
+ HR         |              2
+ IT         |              3
+ Sales      |              2
+(3 rows)
+
+ department | average_salary 
+------------+----------------
+ Finance    |       90000.00
+ IT         |       67666.67
+(2 rows)
+
+ total_salary | highest_salary | lowest_salary 
+--------------+----------------+---------------
+       468000 |          90000 |         30000
+(1 row)
+
+ department | total_salary 
+------------+--------------
+ IT         |       203000
+(1 row)
+
