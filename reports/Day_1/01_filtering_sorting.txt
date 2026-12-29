@@ -1,0 +1,29 @@
+ current_database 
+------------------
+ fde_week3_sql
+(1 row)
+
+CREATE TABLE
+INSERT 0 0
+  name  | salary 
+--------+--------
+ Divya  |  75000
+ Suresh |  68000
+ Priya  |  45000
+ Arun   |  30000
+(4 rows)
+
+  name   | annual_salary 
+---------+---------------
+ Karthik |       1080000
+ Divya   |        900000
+ Suresh  |        816000
+(3 rows)
+
+  name   
+---------
+ Divya
+ Karthik
+ Meena
+(3 rows)
+
