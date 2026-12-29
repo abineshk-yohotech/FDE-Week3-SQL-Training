@@ -1,0 +1,21 @@
+CREATE TABLE
+CREATE TABLE
+TRUNCATE TABLE
+DO
+ violated_constraint | error_code |                                           error_message                                            
+---------------------+------------+----------------------------------------------------------------------------------------------------
+ NOT NULL            | 23502      | null value in column "customer_email" of relation "orders_v2" violates not-null constraint
+ CHECK               | 23514      | new row for relation "orders_v2" violates check constraint "orders_v2_amount_check"
+ FOREIGN KEY         | 23503      | insert or update on table "orders_v2" violates foreign key constraint "orders_v2_customer_id_fkey"
+ UNIQUE              | 23505      | duplicate key value violates unique constraint "orders_v2_order_number_key"
+ PRIMARY KEY         | 23505      | duplicate key value violates unique constraint "orders_v2_pkey"
+(5 rows)
+
+INSERT 0 3
+ id  | order_number |   customer_email   | amount | customer_id 
+-----+--------------+--------------------+--------+-------------
+ 201 | ORD-201      | arun@example.test  |   1200 |           1
+ 202 | ORD-202      | priya@example.test |    800 |           2
+ 203 | ORD-203      | rahul@example.test |   1500 |           3
+(3 rows)
+
