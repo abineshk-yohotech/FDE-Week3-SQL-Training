@@ -1,0 +1,44 @@
+CREATE TABLE
+CREATE TABLE
+INSERT 0 4
+INSERT 0 4
+ name  | order_id | amount 
+-------+----------+--------
+ Arun  |      101 |    500
+ Arun  |      102 |    700
+ Priya |      103 |    300
+(3 rows)
+
+ name  | order_id | amount 
+-------+----------+--------
+ Arun  |      101 |    500
+ Arun  |      102 |    700
+ Priya |      103 |    300
+ Rahul |     NULL |   NULL
+ Divya |     NULL |   NULL
+(5 rows)
+
+ name  | order_id | customer_id | amount 
+-------+----------+-------------+--------
+ Arun  |      101 |           1 |    500
+ Arun  |      102 |           1 |    700
+ Priya |      103 |           2 |    300
+ NULL  |      104 |           5 |    900
+ Rahul |     NULL |        NULL |   NULL
+ Divya |     NULL |        NULL |   NULL
+(6 rows)
+
+ name  
+-------
+ Rahul
+ Divya
+(2 rows)
+
+ name  | order_id | amount 
+-------+----------+--------
+ Arun  |      101 |    500
+ Arun  |      102 |    700
+ Priya |      103 |    300
+ NULL  |      104 |    900
+(4 rows)
+
