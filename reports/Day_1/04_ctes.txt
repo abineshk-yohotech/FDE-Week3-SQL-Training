@@ -1,0 +1,22 @@
+ name  | total_amount 
+-------+--------------
+ Arun  |         1200
+ Priya |          300
+(2 rows)
+
+ name | total_amount 
+------+--------------
+ Arun |         1200
+(1 row)
+
+ name  | total_amount | order_count 
+-------+--------------+-------------
+ Arun  |         1200 |           2
+ Priya |          300 |           1
+(2 rows)
+
+ name | total_amount 
+------+--------------
+ Arun |         1200
+(1 row)
+
