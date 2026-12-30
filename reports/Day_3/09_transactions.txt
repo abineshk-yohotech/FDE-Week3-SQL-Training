@@ -1,0 +1,17 @@
+Initial balances:
+Arun: 10000
+Priya: 5000
+
+After successful transfer:
+Arun: 8000
+Priya: 7000
+
+Simulated failure - transaction rolled back
+Balances after rollback:
+Arun: 8000
+Priya: 7000
+
+Transfer rejected: Insufficient balance
+Final balances:
+Arun: 8000
+Priya: 7000
