@@ -1,0 +1,89 @@
+select pg_catalog.version()
+[raw sql] [SQL parameters hidden due to hide_parameters=True]
+select current_schema()
+[raw sql] [SQL parameters hidden due to hide_parameters=True]
+show standard_conforming_strings
+[raw sql] [SQL parameters hidden due to hide_parameters=True]
+BEGIN (implicit)
+CREATE SCHEMA IF NOT EXISTS day3_orm
+[generated in 0.00051s] [SQL parameters hidden due to hide_parameters=True]
+COMMIT
+BEGIN (implicit)
+SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname IN (%(table_names_1)s, %(table_names_2)s) AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_namespace.nspname = %(nspname_1)s
+[generated in 0.00178s] [SQL parameters hidden due to hide_parameters=True]
+
+CREATE TABLE day3_orm.customers (
+	id SERIAL NOT NULL, 
+	name VARCHAR(100) NOT NULL, 
+	PRIMARY KEY (id)
+)
+
+
+[no key 0.00055s] [SQL parameters hidden due to hide_parameters=True]
+
+CREATE TABLE day3_orm.orders (
+	id SERIAL NOT NULL, 
+	customer_id INTEGER NOT NULL, 
+	amount INTEGER NOT NULL, 
+	PRIMARY KEY (id), 
+	FOREIGN KEY(customer_id) REFERENCES day3_orm.customers (id)
+)
+
+
+[no key 0.00059s] [SQL parameters hidden due to hide_parameters=True]
+COMMIT
+BEGIN (implicit)
+SELECT day3_orm.customers.id, day3_orm.customers.name 
+FROM day3_orm.customers 
+WHERE day3_orm.customers.id = %(pk_1)s
+[generated in 0.00040s] [SQL parameters hidden due to hide_parameters=True]
+INSERT INTO day3_orm.customers (id, name) VALUES (%(id)s, %(name)s)
+[generated in 0.00041s] [SQL parameters hidden due to hide_parameters=True]
+INSERT INTO day3_orm.orders (id, customer_id, amount) VALUES (%(id__0)s, %(customer_id__0)s, %(amount__0)s), (%(id__1)s, %(customer_id__1)s, %(amount__1)s)
+[generated in 0.00011s (insertmanyvalues) 1/1 (unordered)] [SQL parameters hidden due to hide_parameters=True]
+SELECT day3_orm.customers.id, day3_orm.customers.name 
+FROM day3_orm.customers 
+WHERE day3_orm.customers.id = %(pk_1)s
+[cached since 0.01524s ago] [SQL parameters hidden due to hide_parameters=True]
+INSERT INTO day3_orm.customers (id, name) VALUES (%(id)s, %(name)s)
+[cached since 0.01349s ago] [SQL parameters hidden due to hide_parameters=True]
+INSERT INTO day3_orm.orders (id, customer_id, amount) VALUES (%(id__0)s, %(customer_id__0)s, %(amount__0)s), (%(id__1)s, %(customer_id__1)s, %(amount__1)s)
+[cached since 0.01155s ago (insertmanyvalues) 1/1 (unordered)] [SQL parameters hidden due to hide_parameters=True]
+SELECT day3_orm.customers.id, day3_orm.customers.name 
+FROM day3_orm.customers 
+WHERE day3_orm.customers.id = %(pk_1)s
+[cached since 0.02244s ago] [SQL parameters hidden due to hide_parameters=True]
+INSERT INTO day3_orm.customers (id, name) VALUES (%(id)s, %(name)s)
+[cached since 0.01962s ago] [SQL parameters hidden due to hide_parameters=True]
+INSERT INTO day3_orm.orders (id, customer_id, amount) VALUES (%(id__0)s, %(customer_id__0)s, %(amount__0)s), (%(id__1)s, %(customer_id__1)s, %(amount__1)s)
+[cached since 0.01855s ago (insertmanyvalues) 1/1 (unordered)] [SQL parameters hidden due to hide_parameters=True]
+COMMIT
+BEGIN (implicit)
+SELECT day3_orm.customers.id, day3_orm.customers.name 
+FROM day3_orm.customers ORDER BY day3_orm.customers.id
+[generated in 0.00033s] [SQL parameters hidden due to hide_parameters=True]
+SELECT day3_orm.orders.id, day3_orm.orders.customer_id, day3_orm.orders.amount 
+FROM day3_orm.orders 
+WHERE %(param_1)s = day3_orm.orders.customer_id ORDER BY day3_orm.orders.id
+[generated in 0.00038s] [SQL parameters hidden due to hide_parameters=True]
+SELECT day3_orm.orders.id, day3_orm.orders.customer_id, day3_orm.orders.amount 
+FROM day3_orm.orders 
+WHERE %(param_1)s = day3_orm.orders.customer_id ORDER BY day3_orm.orders.id
+[cached since 0.002715s ago] [SQL parameters hidden due to hide_parameters=True]
+SELECT day3_orm.orders.id, day3_orm.orders.customer_id, day3_orm.orders.amount 
+FROM day3_orm.orders 
+WHERE %(param_1)s = day3_orm.orders.customer_id ORDER BY day3_orm.orders.id
+[cached since 0.005457s ago] [SQL parameters hidden due to hide_parameters=True]
+ROLLBACK
+BEGIN (implicit)
+SELECT day3_orm.customers.id, day3_orm.customers.name 
+FROM day3_orm.customers 
+WHERE day3_orm.customers.id = %(pk_1)s
+[cached since 0.0448s ago] [SQL parameters hidden due to hide_parameters=True]
+SELECT day3_orm.orders.id, day3_orm.orders.customer_id, day3_orm.orders.amount 
+FROM day3_orm.orders 
+WHERE %(param_1)s = day3_orm.orders.customer_id ORDER BY day3_orm.orders.id
+[cached since 0.01479s ago] [SQL parameters hidden due to hide_parameters=True]
+ROLLBACK

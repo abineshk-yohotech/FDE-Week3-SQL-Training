@@ -1,0 +1,18 @@
+
+Customer Order Counts:
+Arun: 2 orders
+Priya: 2 orders
+Rahul: 2 orders
+
+Arun's Orders:
+Order 101: 1200
+Order 102: 800
+
+Connection Pool Configuration:
+Pool size: 5
+Maximum overflow: 2
+Maximum simultaneous connections: 7
+Pool size: 5  Connections in pool: 1 Current Overflow: -4 Current Checked out connections: 0
+
+One session per request demonstrated.
+SQL generated using echo=True.
