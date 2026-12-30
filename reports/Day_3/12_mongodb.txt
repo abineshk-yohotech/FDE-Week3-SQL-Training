@@ -1,0 +1,72 @@
+MongoDB connection successful
+
+Total employees:
+5
+
+IT Employees:
+[
+    {
+        "name": "Arun",
+        "department_id": "IT",
+        "salary": 60000
+    },
+    {
+        "name": "Divya",
+        "department_id": "IT",
+        "salary": 75000
+    }
+]
+
+Modified documents:
+1
+Updated employee:
+{
+    "name": "Arun",
+    "department_id": "IT",
+    "salary": 65000
+}
+
+Average Salary by Department:
+[
+    {
+        "_id": "HR",
+        "average_salary": 46500.0
+    },
+    {
+        "_id": "IT",
+        "average_salary": 70000.0
+    },
+    {
+        "_id": "Sales",
+        "average_salary": 52000.0
+    }
+]
+
+Employees with Department Names:
+[
+    {
+        "name": "Anitha",
+        "salary": 48000,
+        "department": "Human Resources"
+    },
+    {
+        "name": "Arun",
+        "salary": 65000,
+        "department": "Information Technology"
+    },
+    {
+        "name": "Divya",
+        "salary": 75000,
+        "department": "Information Technology"
+    },
+    {
+        "name": "Meena",
+        "salary": 52000,
+        "department": "Sales"
+    },
+    {
+        "name": "Priya",
+        "salary": 45000,
+        "department": "Human Resources"
+    }
+]
