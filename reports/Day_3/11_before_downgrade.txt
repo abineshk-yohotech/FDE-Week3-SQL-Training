@@ -1,0 +1,8 @@
+ column_name |     data_type     
+-------------+-------------------
+ id          | integer
+ name        | character varying
+ email       | character varying
+ phone       | character varying
+(4 rows)
+
