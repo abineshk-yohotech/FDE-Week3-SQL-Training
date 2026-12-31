@@ -1,0 +1,27 @@
+Client Credentials Flow
+-----------------------
+Token acquired: my_j****
+Token lifetime: 30 seconds
+GET /data -> 200
+Response: {'data': 'FDE protected data', 'status': 'Access granted'}
+
+Waiting 10 seconds...
+Elapsed time: 10.1 seconds
+GET /data -> 200
+Response: {'data': 'FDE protected data', 'status': 'Access granted'}
+
+Waiting 10 seconds...
+Elapsed time: 20.1 seconds
+GET /data -> 200
+Response: {'data': 'FDE protected data', 'status': 'Access granted'}
+
+Waiting 11 seconds...
+Elapsed time: 31.1 seconds
+GET /data -> 401
+Token expired or invalid, acquiring new token
+Token acquired: 5uzQ****
+Token lifetime: 30 seconds
+Retry GET /data -> 200
+Response: {'data': 'FDE protected data', 'status': 'Access granted'}
+
+Automatic token refresh demonstrated successfully
