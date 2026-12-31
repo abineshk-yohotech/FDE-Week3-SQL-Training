@@ -1,0 +1,9 @@
+GitHub OAuth authentication successful
+Authorization code received
+OAuth state verification: Passed
+PKCE code exchange: Passed
+Token received (masked): gho_****
+Logged in as: abineshk-yohotech
+CSRF Prevention Test:
+{"detail":"Invalid OAuth state"}
+HTTP Status: 400
